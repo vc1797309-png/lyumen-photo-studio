@@ -351,6 +351,8 @@ img { display: block; max-width: 100%; }
 .map-coordinate { position: absolute; top: 22px; left: 23px; color: var(--subtle); font-size: 8px; letter-spacing: .1em; line-height: 1.7; }
 .map-tag { position: absolute; right: 20px; top: 21px; color: var(--subtle); font-size: 8px; letter-spacing: .15em; }
 .map-label { position: absolute; bottom: 20px; left: 22px; color: var(--gold); font-size: 8px; letter-spacing: .15em; }
+.map-open-link { position: absolute; right: 16px; bottom: 14px; z-index: 2; display: inline-flex; align-items: center; gap: 7px; padding: 10px 12px; border: 1px solid rgba(212, 163, 115, .52); background: rgba(13, 11, 10, .82); color: var(--paper); font-size: 8px; letter-spacing: .1em; text-decoration: none; text-transform: uppercase; transition: background 180ms ease, color 180ms ease; }
+.map-open-link:hover { background: var(--gold); color: #19110b; }
 .availability { position: absolute; right: -14px; bottom: 25px; display: grid; min-width: 215px; gap: 7px; padding: 18px 19px; border: 1px solid var(--line-strong); background: var(--panel); box-shadow: 0 15px 40px rgba(0, 0, 0, .18); }
 .availability > span:nth-child(2) { color: var(--subtle); font-size: 7px; letter-spacing: .12em; }
 .availability strong { color: var(--paper); font-family: var(--display); font-size: 22px; font-weight: 400; }
